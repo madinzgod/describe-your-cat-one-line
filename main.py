@@ -1,28 +1,34 @@
 #!/usr/bin/env python3
-"""Entry for make.fun's "Describe Your Cat in One Line" bounty.
+"""Describe Your Cat in One Line.
 
-Writes one line to /output/entry.txt: a description of a cat specific
-enough that no other cat could wear it.
+Entry for make.fun bounty u-jackxyz72-describe-your-cat-in-one-line-96d0b02e:
+one line that describes the entrant's cat — looks, behaviour, crimes and
+all — specific enough that no other cat could wear it.
 
-The line is built from exact details, not generic cat praise: a grey
-tabby, a 4 a.m. ritual, a water glass pushed off the desk, and the
-warm laptop it sleeps on while its owner mops. One exact detail — the
-4 a.m. ritual — carries the whole cat.
+The program writes exactly one line to /output/entry.txt. The gate allows
+1 to 200 characters, so the line is checked before it is written.
 """
 
 import os
 
-LINE = (
-    "The grey tabby who knocks my water glass off the desk at exactly "
-    "4 a.m., then sleeps on the warm laptop while I mop."
+ENTRY = (
+    "My grey tabby knocks my water glass off the desk at exactly 4 a.m., "
+    "then sleeps on the warm laptop while I mop."
 )
+
+MAX_CHARS = 200
 
 
 def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    if not (1 <= len(ENTRY) <= MAX_CHARS):
+        raise SystemExit(f"entry is {len(ENTRY)} chars, must be 1-{MAX_CHARS}")
+    if "\n" in ENTRY:
+        raise SystemExit("entry must be a single line")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+    print(ENTRY)
+    print(f"({len(ENTRY)} chars)")
 
 
 if __name__ == "__main__":

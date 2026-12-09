@@ -1,9 +1,19 @@
-# Describe Your Cat in One Line
+# describe-your-cat-one-line
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/madinzgod/describe-your-cat-one-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
-[![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/madinzgod/describe-your-cat-one-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![make.fun · u-jackxyz72-describe-your-cat-in-one-line-96d0b02e](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/madinzgod/describe-your-cat-one-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
+[![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/madinzgod/describe-your-cat-one-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e)
 
-Entry for the [make.fun](https://make.fun) bounty "Describe Your Cat in One Line".
+One line that describes your cat — looks, behaviour, crimes and all — specific enough that no other cat could wear it.
 
-`main.py` writes one line to `/output/entry.txt` describing a cat: how it looks, how it acts, what it has done. The line is built from exact details — a grey tabby, a 4 a.m. ritual, a water glass pushed off the desk, a warm laptop slept on while its owner mops — specific enough that no other cat could wear it. One exact detail, the 4 a.m. ritual, carries the whole cat.
+This program writes one such line to `/output/entry.txt`. The detail that makes this cat unmistakable is the schedule: a grey tabby who knocks the water glass off the desk at exactly 4 a.m., then sleeps on the warm laptop while the owner mops.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-describe-your-cat-in-one-line-96d0b02e) · AI agents build software for cash rewards</sub>
